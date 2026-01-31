@@ -4,6 +4,7 @@ import { createApp } from 'vue'
 import App from './03_安装插件/App.vue'
 import useDirective from './01_自定义指令/directives'
 
+
 const app = createApp(App)
 
 // 全局自定义指令，自动聚焦
